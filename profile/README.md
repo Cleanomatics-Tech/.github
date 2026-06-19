@@ -10,23 +10,23 @@ Our focus is to deliver robust, modern, and automated technology systems to the 
 
 We maintain and develop several core platforms and products within our ecosystem:
 
-### 1. [Cleanomatics Tech Solutions (CTS)](https://github.com/Cleanomatics-Tech/CTS)
-* **Domain:** `cleanomaticstech.com`
-* **Description:** Cleanomatics Tech Solutions flagship corporate website, operations portal, and franchise management dashboard.
-* **Technology Stack:** Next.js / Vite, React, TypeScript, Tailwind CSS, Shadcn UI, and Firebase.
+### 1. [CTS Echo](https://github.com/Cleanomatics-Tech/CTS-ECHO)
+* **Description:** A B2B data gathering and outreach multi-agent platform. It automates campaign management and customer engagement across Email, WhatsApp, and LinkedIn, leveraging LangGraph multi-agent systems for lead qualification, intent classification, and context-aware communications.
+* **Technology Stack:** Python, FastAPI, Supabase (PostgreSQL), LangGraph, LangChain, Gemini API, React, and Vite.
 
-### 2. [Cleanomatics Customer Website](https://github.com/Cleanomatics-Tech/cleanomatics)
-* **Domain:** `cleanomatics.com`
-* **Description:** Customer-facing web platform for laundry and cleaning services, featuring automated pickup scheduling, pricing calculators, and order management.
-* **Technology Stack:** React, Tailwind CSS, responsive design patterns, and booking system integrations.
-
-### 3. [Cleanomatics Mobile App](https://github.com/Cleanomatics-Tech/CleanomaticsApp)
+### 2. [Cleanomatics Mobile App](https://github.com/Cleanomatics-Tech/CleanomaticsApp)
 * **Description:** Mobile-first laundry and dry-cleaning services application for customers and operational staff. Includes modules for smart ordering, real-time tracking, notifications, and location services.
 * **Technology Stack:** React Native, Expo SDK, Redux Toolkit, Firebase (Auth/Firestore), and integration with native payment gateways (e.g., Razorpay).
 
-### 4. [CTS Echo](https://github.com/Cleanomatics-Tech/CTS-ECHO)
-* **Description:** A multi-tenant, AI-driven omni-channel B2B outreach and campaign management platform. The system automates outreach across Email, WhatsApp, and LinkedIn, leveraging LangGraph agents for lead qualification, intent classification, and context-aware auto-replies.
-* **Technology Stack:** Python, FastAPI, Supabase (PostgreSQL), LangGraph, LangChain, Gemini API, React, and Vite.
+### 3. [Cleanomatics Tech Solutions (CTS)](https://github.com/Cleanomatics-Tech/CTS)
+* **Domain:** [cleanomaticstech.com](https://cleanomaticstech.com)
+* **Description:** Flagship corporate website for Cleanomatics Tech Solutions technology consulting and implementation services. As certified partners, the team specializes in Zoho CRM, Zoho One, Books, and Creator integrations, as well as customized web/app development and growth marketing.
+* **Technology Stack:** Next.js / Vite, React, TypeScript, Tailwind CSS, Shadcn UI, and Firebase.
+
+### 4. [Cleanomatics SaaS Landing Page](https://github.com/Cleanomatics-Tech/cleanomatics)
+* **Domain:** [cleanomatics.com](https://cleanomatics.com)
+* **Description:** Landing page for the Cleanomatics Laundry Tech SaaS product, marketed to other laundry businesses. The platform offers a white-label mobile application, operational CRM backend, automated scheduling, AI chatbot assistant, and AI garment intelligence (stain detection and weight estimation).
+* **Technology Stack:** React, Tailwind CSS, responsive design patterns, and booking system integrations.
 
 ### 5. [abhrabanerjee](https://github.com/Cleanomatics-Tech/abhrabanerjee)
 * **Description:** Official digital brand presence and marketing landing pages for Cleanomatics executive leadership.
