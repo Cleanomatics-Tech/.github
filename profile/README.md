@@ -1,65 +1,55 @@
-# 🌿 Cleanomatics Tech
+# Cleanomatics Tech
 
-Welcome to the official GitHub organization for **Cleanomatics Tech**! We are a forward-thinking technology company specializing in clean-tech software, automated laundry solutions, smart AI agent integrations, and premium web platforms.
+Welcome to the official GitHub organization for Cleanomatics Tech. We specialize in clean-tech software development, automated laundry operations systems, smart artificial intelligence agents, and enterprise-grade web applications.
 
-Our mission is to bring high-quality, modern, and automated solutions to the cleaning and service industry.
+Our focus is to deliver robust, modern, and automated technology systems to the cleaning and service industries.
 
 ---
 
-## 🚀 Our Projects & Portfolio
+## Repository Portfolio
 
 We maintain and develop several core platforms and products within our ecosystem:
 
-### 1. [CTS](https://github.com/Cleanomatics-Tech/CTS) (`cleanomaticstech.com`)
-* **Purpose:** Cleanomatics Tech Solutions flagship corporate website.
-* **Tech Stack:** Next.js, React, Firebase, Tailwind CSS.
+### 1. [Cleanomatics Tech Solutions (CTS)](https://github.com/Cleanomatics-Tech/CTS)
+* **Domain:** `cleanomaticstech.com`
+* **Description:** Cleanomatics Tech Solutions flagship corporate website, operations portal, and franchise management dashboard.
+* **Technology Stack:** Next.js / Vite, React, TypeScript, Tailwind CSS, Shadcn UI, and Firebase.
 
-### 2. [Cleanomatics Website](https://github.com/Cleanomatics-Tech/cleanomatics) (`cleanomatics.com`)
-* **Purpose:** Core customer-facing website for Cleanomatics cleaning services.
-* **Tech Stack:** Modern Web Frontends, responsive UI, automated scheduling integrations.
+### 2. [Cleanomatics Customer Website](https://github.com/Cleanomatics-Tech/cleanomatics)
+* **Domain:** `cleanomatics.com`
+* **Description:** Customer-facing web platform for laundry and cleaning services, featuring automated pickup scheduling, pricing calculators, and order management.
+* **Technology Stack:** React, Tailwind CSS, responsive design patterns, and booking system integrations.
 
-### 3. [Cleanomatics App](https://github.com/Cleanomatics-Tech/CleanomaticsApp)
-* **Purpose:** Mobile-first laundry and dry-cleaning services application for customers and operational staff.
-* **Tech Stack:** React Native, Expo, mobile payment processing, and real-time tracking.
+### 3. [Cleanomatics Mobile App](https://github.com/Cleanomatics-Tech/CleanomaticsApp)
+* **Description:** Mobile-first laundry and dry-cleaning services application for customers and operational staff. Includes modules for smart ordering, real-time tracking, notifications, and location services.
+* **Technology Stack:** React Native, Expo SDK, Redux Toolkit, Firebase (Auth/Firestore), and integration with native payment gateways (e.g., Razorpay).
 
-### 4. [CTS-ECHO](https://github.com/Cleanomatics-Tech/CTS-ECHO)
-* **Purpose:** LinkedIn AI Agent designed to automate outreach, analyze network engagement, and drive smart B2B lead generation.
-* **Tech Stack:** Python, LangChain, LLMs (Large Language Models), automation tooling.
+### 4. [CTS Echo](https://github.com/Cleanomatics-Tech/CTS-ECHO)
+* **Description:** A multi-tenant, AI-driven omni-channel B2B outreach and campaign management platform. The system automates outreach across Email, WhatsApp, and LinkedIn, leveraging LangGraph agents for lead qualification, intent classification, and context-aware auto-replies.
+* **Technology Stack:** Python, FastAPI, Supabase (PostgreSQL), LangGraph, LangChain, Gemini API, React, and Vite.
 
 ### 5. [abhrabanerjee](https://github.com/Cleanomatics-Tech/abhrabanerjee)
-* **Purpose:** The CMO (Chief Marketing Officer) official branding and marketing website for Cleanomatics.
-* **Tech Stack:** HTML5, CSS3, modern animations, SEO optimized landing pages.
+* **Description:** Official digital brand presence and marketing landing pages for Cleanomatics executive leadership.
+* **Technology Stack:** HTML5, CSS3, modern animations, and SEO optimization.
 
 ---
 
-## 🛠️ Technology Stack & Tools
+## Enterprise Technology Stack
 
-We utilize a modern, scalable developer toolchain to build premium web and mobile experiences:
+Our engineering team utilizes a scalable, modern developer toolchain to build premium web and mobile experiences:
 
-<p align="left">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/expo-%23000.svg?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  
-  <!-- Backend & Database -->
-  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  
-  <!-- Cloud & Hosting -->
-  <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+* **Frontend**: React, Next.js, React Native, Expo, TypeScript, Tailwind CSS, Shadcn UI
+* **Backend & Integrations**: Node.js, Python, FastAPI, Firebase (Authentication, Firestore), Supabase (PostgreSQL)
+* **AI & Automation**: LangGraph, LangChain, Gemini API, custom IMAP/SMTP workers, Zoho CRM/Bigin integrations
+* **Hosting & Infrastructure**: Vercel, Docker
 
 ---
 
-## 📫 Get in Touch
+## Contact and Inquiries
 
-* **Website:** [cleanomaticstech.com](https://cleanomaticstech.com) & [cleanomatics.com](https://cleanomatics.com)
-* **LinkedIn:** Connect with us to see our active projects and open-source updates.
+* **Official Corporate Site:** [cleanomaticstech.com](https://cleanomaticstech.com)
+* **Customer Portal:** [cleanomatics.com](https://cleanomatics.com)
+* **LinkedIn:** Connect with Cleanomatics Tech Solutions on LinkedIn to see active projects and open-source updates.
 
 ---
-<p align="center">
-  Generated with 💚 by the Cleanomatics Tech Core Team.
-</p>
+Cleanomatics Tech Core Team.
